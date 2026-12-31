@@ -232,7 +232,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:43",
+    "id": "tt2014553:1:45",
     "season": 1,
     "episode": 22,
     "title": "The Dragon Dance / Teacher Harriet's Birthday",
@@ -241,7 +241,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:45",
+    "id": "tt2014553:1:43",
     "season": 1,
     "episode": 23,
     "title": "Clean Up Time / Neighborhood Clean Up",
@@ -277,7 +277,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:53",
+    "id": "tt2014553:1:57",
     "season": 1,
     "episode": 27,
     "title": "It's Time to Go / Daniel Doesn't Want to Stop Playing",
@@ -286,7 +286,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:55",
+    "id": "tt2014553:1:59",
     "season": 1,
     "episode": 28,
     "title": "Safety Patrol / Safety at the Beach",
@@ -295,7 +295,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:57",
+    "id": "tt2014553:1:61",
     "season": 1,
     "episode": 29,
     "title": "Neighbor Day",
@@ -304,7 +304,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:58",
+    "id": "tt2014553:1:53",
     "season": 1,
     "episode": 30,
     "title": "Calm at the Clock Factory / Calm for Storytime",
@@ -313,7 +313,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:60",
+    "id": "tt2014553:1:64",
     "season": 1,
     "episode": 31,
     "title": "Daniel's New Friend / Same and Different",
@@ -322,7 +322,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:62",
+    "id": "tt2014553:1:55",
     "season": 1,
     "episode": 32,
     "title": "Katerina's Costume / Dress Up Day",
@@ -331,7 +331,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:64",
+    "id": "tt2014553:1:76",
     "season": 1,
     "episode": 33,
     "title": "Snowflake Day",
@@ -340,7 +340,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:65",
+    "id": "tt2014553:1:62",
     "season": 1,
     "episode": 34,
     "title": "A Snowy Day / Tutu All the Time",
@@ -349,7 +349,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:67",
+    "id": "tt2014553:1:72",
     "season": 1,
     "episode": 35,
     "title": "Daniel Gets a Cold / Mom Tiger Is Sick",
@@ -358,7 +358,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:69",
+    "id": "tt2014553:1:68",
     "season": 1,
     "episode": 36,
     "title": "Duckling Goes Home / Daniel Feels Left Out",
@@ -367,7 +367,7 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:71",
+    "id": "tt2014553:1:70",
     "season": 1,
     "episode": 37,
     "title": "Daniel Gets Frustrated / Frustration at School",
@@ -376,18 +376,9 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:1:75",
+    "id": "tt2014553:1:74",
     "season": 1,
     "episode": 38,
-    "title": "Someone Else's Feelings / Empathy at School",
-    "released": "2014-02-20T19:30:00.000Z",
-    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe5450246c.jpg",
-    "runtime": "30min"
-   },
-   {
-    "id": "tt2014553:1:73",
-    "season": 1,
-    "episode": 39,
     "title": "Daniel is Jealous / Jealousy at the Treehouse",
     "released": "2014-02-19T19:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe530ef388.jpg",
@@ -395,6 +386,15 @@
    },
    {
     "id": "tt2014553:1:77",
+    "season": 1,
+    "episode": 39,
+    "title": "Someone Else's Feelings / Empathy at School",
+    "released": "2014-02-20T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe5450246c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:66",
     "season": 1,
     "episode": 40,
     "title": "Line Leader Daniel / Neighborhood Jobs",
@@ -970,9 +970,18 @@
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:1",
+    "id": "tt2014553:0:3",
     "season": 5,
     "episode": 1,
+    "title": "Won't You Sing Along With Me?",
+    "released": "2020-08-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5f403c03e66d9.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:1",
+    "season": 5,
+    "episode": 2,
     "title": "Daniel's Substitute Teacher",
     "released": "2020-08-17T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5f402e88e8a7f.jpg",
@@ -981,7 +990,7 @@
    {
     "id": "tt2014553:5:2",
     "season": 5,
-    "episode": 2,
+    "episode": 3,
     "title": "Prince Wednesday's Accident / Daniel and Miss Elaina's Kite Accident",
     "released": "2020-08-18T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc10378834c.jpg",
@@ -990,7 +999,7 @@
    {
     "id": "tt2014553:5:4",
     "season": 5,
-    "episode": 3,
+    "episode": 4,
     "title": "Quiet Time at School / Naptime in Blanket City",
     "released": "2020-08-19T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1048cc6fd.jpg",
@@ -999,7 +1008,7 @@
    {
     "id": "tt2014553:5:6",
     "season": 5,
-    "episode": 4,
+    "episode": 5,
     "title": "The Fire Drill / Daniel and Mom Go to the Market",
     "released": "2020-08-20T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1059847a1.jpg",
@@ -1008,88 +1017,88 @@
    {
     "id": "tt2014553:5:8",
     "season": 5,
-    "episode": 5,
+    "episode": 6,
     "title": "Daniel Waits with Dad / Margaret's New Shoes",
     "released": "2020-08-21T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1066eaa9e.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:10",
+    "id": "tt2014553:5:14",
     "season": 5,
-    "episode": 6,
+    "episode": 7,
     "title": "Daniel's New Friend Max / A New Friend at the Clock Factory",
     "released": "2021-04-05T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:12",
+    "id": "tt2014553:5:16",
     "season": 5,
-    "episode": 7,
+    "episode": 8,
     "title": "Jodi's Asthma / Daniel and Max Play at the Playground",
     "released": "2021-04-06T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:14",
+    "id": "tt2014553:5:10",
     "season": 5,
-    "episode": 8,
+    "episode": 9,
     "title": "Daniel's Rocking Chair / Prince Wednesday Gives Away His Book",
     "released": "2021-04-07T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:16",
+    "id": "tt2014553:5:12",
     "season": 5,
-    "episode": 9,
+    "episode": 10,
     "title": "Daniel Does It Himself / Daniel Learns to Swing",
     "released": "2021-04-08T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:18",
+    "id": "tt2014553:5:20",
     "season": 5,
-    "episode": 10,
+    "episode": 11,
     "title": "Margaret's First Thank You Day",
     "released": "2021-08-16T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:19",
+    "id": "tt2014553:5:25",
     "season": 5,
-    "episode": 11,
+    "episode": 12,
     "title": "Daniel Goes to the Hospital",
     "released": "2021-08-17T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:20",
+    "id": "tt2014553:5:18",
     "season": 5,
-    "episode": 12,
+    "episode": 13,
     "title": "Prince Tuesday Goes to College / Daniel Misses Grandpere",
     "released": "2021-08-18T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:22",
+    "id": "tt2014553:5:21",
     "season": 5,
-    "episode": 13,
+    "episode": 14,
     "title": "Tiger Family Lunch / Dinnertime at Jodi's",
     "released": "2021-08-19T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
    },
    {
-    "id": "tt2014553:5:24",
+    "id": "tt2014553:5:23",
     "season": 5,
-    "episode": 14,
+    "episode": 15,
     "title": "Daniel and Miss Elaina Bake Pretzels / O Gives Daniel Space",
     "released": "2021-08-20T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1098,7 +1107,7 @@
    {
     "id": "tt2014553:5:26",
     "season": 5,
-    "episode": 15,
+    "episode": 16,
     "title": "The Neighborhood Snowstorm",
     "released": "2022-01-10T19:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1107,7 +1116,7 @@
    {
     "id": "tt2014553:5:27",
     "season": 5,
-    "episode": 16,
+    "episode": 17,
     "title": "Daniel Listens to Dad / Daniel and Katerina Listen to Each Other",
     "released": "2022-01-11T19:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1116,7 +1125,7 @@
    {
     "id": "tt2014553:5:29",
     "season": 5,
-    "episode": 17,
+    "episode": 18,
     "title": "Margaret Gets All the Attention / Prince Tuesday Visits",
     "released": "2022-01-12T19:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1125,7 +1134,7 @@
    {
     "id": "tt2014553:5:31",
     "season": 5,
-    "episode": 18,
+    "episode": 19,
     "title": "Jodi's Lemonade Stand / Daniel Remembers What He Needs",
     "released": "2022-05-16T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1134,7 +1143,7 @@
    {
     "id": "tt2014553:5:33",
     "season": 5,
-    "episode": 19,
+    "episode": 20,
     "title": "Daniel Follows the Rules at the Pool / Daniel's First Swim Class",
     "released": "2022-05-17T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
@@ -1143,20 +1152,11 @@
    {
     "id": "tt2014553:5:35",
     "season": 5,
-    "episode": 20,
+    "episode": 21,
     "title": "Disappointed at the Pool / Disappointed at the Farm",
     "released": "2022-05-18T18:30:00.000Z",
     "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
     "runtime": "30min"
-   },
-   {
-    "id": "tt2014553:0:4",
-    "season": 5,
-    "episode": 21,
-    "title": "Daniel Visits a New Neighborhood",
-    "released": "2022-06-20T18:30:00.000Z",
-    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
-    "runtime": "60min"
    },
    {
     "id": "tt2014553:6:1",
@@ -1798,13 +1798,13 @@
     "runtime": "45min"
    },
    {
-    "id": "tt2014553:0:3",
+    "id": "tt2014553:0:4",
     "season": 0,
     "episode": 2,
-    "title": "Won't You Sing Along With Me?",
-    "released": "2020-08-17T18:30:00.000Z",
-    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5f403c03e66d9.jpg",
-    "runtime": "30min"
+    "title": "Daniel Visits a New Neighborhood",
+    "released": "2022-06-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "60min"
    }
   ]
  }
