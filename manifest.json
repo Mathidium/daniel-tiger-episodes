@@ -1,0 +1,24 @@
+{
+ "id": "community.daniel-tiger-episodes",
+ "version": "1.0.0",
+ "name": "Daniel Tiger Episodes",
+ "description": "Episode list for one show: seasons 1-5 as full half hours, seasons 6 and up as single stories.",
+ "types": [
+  "series"
+ ],
+ "catalogs": [],
+ "resources": [
+  {
+   "name": "meta",
+   "types": [
+    "series"
+   ],
+   "idPrefixes": [
+    "tt2014553"
+   ]
+  }
+ ],
+ "idPrefixes": [
+  "tt2014553"
+ ]
+}
