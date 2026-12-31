@@ -1,0 +1,1811 @@
+{
+ "meta": {
+  "id": "tt2014553",
+  "type": "series",
+  "name": "Daniel Tiger's Neighborhood",
+  "description": "Daniel Tiger and his friends learn about feelings, routines and growing up in the Neighborhood of Make-Believe.",
+  "genres": [
+   "Fantasy",
+   "Family",
+   "Children",
+   "Animation",
+   "Musical"
+  ],
+  "year": "2012",
+  "releaseInfo": "2012-",
+  "released": "2012-09-03T18:30:00.000Z",
+  "runtime": "30min",
+  "country": "usa",
+  "status": "Continuing",
+  "imdb_id": "tt2014553",
+  "imdbRating": "7.4",
+  "poster": "https://artworks.thetvdb.com/banners/posters/261511-1.jpg",
+  "background": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+  "landscapePoster": "https://artworks.thetvdb.com/banners/fanart/original/261511-2.jpg",
+  "logo": "https://artworks.thetvdb.com/banners/v4/series/261511/clearlogo/611c88cbda68f.png",
+  "posterShape": "poster",
+  "behaviorHints": {
+   "defaultVideoId": null,
+   "hasScheduledVideos": false
+  },
+  "app_extras": {
+   "seasonPosters": {
+    "0": "https://artworks.thetvdb.com/banners/seasons/5c7461532cf1e.jpg",
+    "1": "https://artworks.thetvdb.com/banners/seasons/261511-1-2.jpg",
+    "2": "https://artworks.thetvdb.com/banners/seasons/261511-2-2.jpg",
+    "3": "https://artworks.thetvdb.com/banners/seasons/5b13534f590e8.jpg",
+    "4": "https://artworks.thetvdb.com/banners/seasons/5cf902ddb7272.jpg",
+    "5": "https://artworks.thetvdb.com/banners/series/261511/seasons/1859244/posters/5fc3acd35f9ec.jpg",
+    "6": "https://artworks.thetvdb.com/banners/v4/season/1967664/posters/64d27d104760a.jpg",
+    "7": "https://artworks.thetvdb.com/banners/v4/season/2141338/posters/6a002555acda4.jpg",
+    "8": "https://artworks.thetvdb.com/banners/v4/season/2257489/posters/6a7b6e5716a9e.jpg"
+   }
+  },
+  "videos": [
+   {
+    "id": "tt2014553:1:1",
+    "season": 1,
+    "episode": 1,
+    "title": "Daniel's Birthday / Daniel's Picnic",
+    "released": "2012-09-03T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbd9a2b0b97.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:3",
+    "season": 1,
+    "episode": 2,
+    "title": "Daniel Visits School / Daniel Visits the Doctor",
+    "released": "2012-09-03T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbd9fcaefd6.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:5",
+    "season": 1,
+    "episode": 3,
+    "title": "Daniel’s Babysitter / Daniel Goes to School",
+    "released": "2012-09-04T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda10d4ef5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:7",
+    "season": 1,
+    "episode": 4,
+    "title": "Daniel Gets Mad / Katerina Gets Mad",
+    "released": "2012-09-05T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda25ad654.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:9",
+    "season": 1,
+    "episode": 5,
+    "title": "Prince Wednesday Finds a Way to Play / Finding a Way to Play on Backwards Day",
+    "released": "2012-09-06T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda3b03ab5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:11",
+    "season": 1,
+    "episode": 6,
+    "title": "Daniel and Miss Elaina Play Rocketship / Daniel Plays at the Castle",
+    "released": "2012-09-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda64ecc13.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:13",
+    "season": 1,
+    "episode": 7,
+    "title": "Friends Help Each Other / Daniel Helps O Tell a Story",
+    "released": "2012-09-10T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda7ba443a.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:15",
+    "season": 1,
+    "episode": 8,
+    "title": "Something Special for Dad / I Love You, Mom",
+    "released": "2012-09-11T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbda9078b0f.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:17",
+    "season": 1,
+    "episode": 9,
+    "title": "A Trip to the Enchanted Garden / A Trip to the Crayon Factory",
+    "released": "2012-09-12T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdade79ad9.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:19",
+    "season": 1,
+    "episode": 10,
+    "title": "Daniel Shares his Tigertastic Car / Katerina Shares Her Tutu",
+    "released": "2012-09-13T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdaefb4e49.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:21",
+    "season": 1,
+    "episode": 11,
+    "title": "Prince Wednesday Goes to the Potty / Daniel Goes to the Potty",
+    "released": "2012-09-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdb02caf7b.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:23",
+    "season": 1,
+    "episode": 12,
+    "title": "Fruit Picking Day / Daniel Is Big Enough to Help Dad",
+    "released": "2012-09-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdb2101e4f.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:25",
+    "season": 1,
+    "episode": 13,
+    "title": "Daniel Waits for Show-And-Tell / A Night Out At The Restaurant",
+    "released": "2012-10-05T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdb87a0563.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:27",
+    "season": 1,
+    "episode": 14,
+    "title": "Thank You, Grandpere Tiger! / Neighborhood Thank You Day",
+    "released": "2012-10-25T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdbc2a891f.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:29",
+    "season": 1,
+    "episode": 15,
+    "title": "The Neighborhood Votes / The Class Votes",
+    "released": "2012-10-26T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdbda86874.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:31",
+    "season": 1,
+    "episode": 16,
+    "title": "Be a Vegetable Taster! / Daniel Tries a New Food",
+    "released": "2012-11-19T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdcda9afb7.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:33",
+    "season": 1,
+    "episode": 17,
+    "title": "Good Morning, Daniel! / Goodnight, Daniel!",
+    "released": "2012-12-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdcecc7666.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:37",
+    "season": 1,
+    "episode": 18,
+    "title": "Daniel Gets a Shot / A Stormy Day",
+    "released": "2013-02-11T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdd2145d08.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:35",
+    "season": 1,
+    "episode": 19,
+    "title": "Daniel Plays Ball / O Builds a Tower",
+    "released": "2013-02-01T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdd06d5487.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:39",
+    "season": 1,
+    "episode": 20,
+    "title": "Daniel's Sleepover / Backyard Camping",
+    "released": "2013-02-12T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdeed889c7.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:41",
+    "season": 1,
+    "episode": 21,
+    "title": "You are Special / Daniel is Special",
+    "released": "2013-02-14T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdefe4f663.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:43",
+    "season": 1,
+    "episode": 22,
+    "title": "The Dragon Dance / Teacher Harriet's Birthday",
+    "released": "2013-04-01T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbdfd2879b1.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:45",
+    "season": 1,
+    "episode": 23,
+    "title": "Clean Up Time / Neighborhood Clean Up",
+    "released": "2013-04-22T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe17d90c37.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:47",
+    "season": 1,
+    "episode": 24,
+    "title": "Play Pretend / Super Daniel!",
+    "released": "2013-05-03T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe19b98e24.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:49",
+    "season": 1,
+    "episode": 25,
+    "title": "Daniel Uses His Words / All Aboard",
+    "released": "2013-05-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe83bee93b.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:51",
+    "season": 1,
+    "episode": 26,
+    "title": "The Royal Sandbox / Daniel Says I'm Sorry",
+    "released": "2013-05-21T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe1eecb877.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:53",
+    "season": 1,
+    "episode": 27,
+    "title": "It's Time to Go / Daniel Doesn't Want to Stop Playing",
+    "released": "2013-05-22T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe36acfea5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:55",
+    "season": 1,
+    "episode": 28,
+    "title": "Safety Patrol / Safety at the Beach",
+    "released": "2013-07-15T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe40c9fc9b.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:57",
+    "season": 1,
+    "episode": 29,
+    "title": "Neighbor Day",
+    "released": "2013-09-02T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe41fcff67.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:58",
+    "season": 1,
+    "episode": 30,
+    "title": "Calm at the Clock Factory / Calm for Storytime",
+    "released": "2013-09-03T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe434dbc9e.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:60",
+    "season": 1,
+    "episode": 31,
+    "title": "Daniel's New Friend / Same and Different",
+    "released": "2013-09-27T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe460badf4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:62",
+    "season": 1,
+    "episode": 32,
+    "title": "Katerina's Costume / Dress Up Day",
+    "released": "2013-10-28T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe473b156d.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:64",
+    "season": 1,
+    "episode": 33,
+    "title": "Snowflake Day",
+    "released": "2013-11-25T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe4878e677.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:65",
+    "season": 1,
+    "episode": 34,
+    "title": "A Snowy Day / Tutu All the Time",
+    "released": "2013-12-03T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe4cc8f3ba.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:67",
+    "season": 1,
+    "episode": 35,
+    "title": "Daniel Gets a Cold / Mom Tiger Is Sick",
+    "released": "2014-01-20T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe4e2cff54.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:69",
+    "season": 1,
+    "episode": 36,
+    "title": "Duckling Goes Home / Daniel Feels Left Out",
+    "released": "2014-02-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe4f998930.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:71",
+    "season": 1,
+    "episode": 37,
+    "title": "Daniel Gets Frustrated / Frustration at School",
+    "released": "2014-02-18T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe50d5402d.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:75",
+    "season": 1,
+    "episode": 38,
+    "title": "Someone Else's Feelings / Empathy at School",
+    "released": "2014-02-20T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe5450246c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:73",
+    "season": 1,
+    "episode": 39,
+    "title": "Daniel is Jealous / Jealousy at the Treehouse",
+    "released": "2014-02-19T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe530ef388.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:1:77",
+    "season": 1,
+    "episode": 40,
+    "title": "Line Leader Daniel / Neighborhood Jobs",
+    "released": "2014-02-21T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe558a1b2c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:1",
+    "season": 2,
+    "episode": 1,
+    "title": "The Tiger Family Grows / Daniel Learns about Being a Big Brother",
+    "released": "2014-08-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbe9c6ba4d1.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:3",
+    "season": 2,
+    "episode": 2,
+    "title": "The Baby Is Here",
+    "released": "2014-08-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbea94f0b97.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:4",
+    "season": 2,
+    "episode": 3,
+    "title": "Time for Daniel / There's Time for Daniel and Baby Too",
+    "released": "2014-08-19T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbeb6ce5525.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:6",
+    "season": 2,
+    "episode": 4,
+    "title": "Playtime Is Different / The Playground Is Different With Baby",
+    "released": "2014-08-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbeb86bce75.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:8",
+    "season": 2,
+    "episode": 5,
+    "title": "Daniel Fixes Trolley / Problem Solver Daniel",
+    "released": "2014-11-03T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbeb9caa3af.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:10",
+    "season": 2,
+    "episode": 6,
+    "title": "Daniel's Friends Say No / Prince Wednesday Doesn't Want to Play",
+    "released": "2014-11-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbec2da9055.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:12",
+    "season": 2,
+    "episode": 7,
+    "title": "Daniel's Winter Adventure / Neighborhood Nutcracker",
+    "released": "2014-12-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbecf445ebf.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:14",
+    "season": 2,
+    "episode": 8,
+    "title": "It's Love Day! / Daniel's Love Day Surprise",
+    "released": "2015-02-09T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed02d3704.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:16",
+    "season": 2,
+    "episode": 9,
+    "title": "Daniel Explores Nature / Daniel's Nature Walk",
+    "released": "2015-04-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed1446e03.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:18",
+    "season": 2,
+    "episode": 10,
+    "title": "Miss Elaina Gets Hurt / Daniel Feels Better",
+    "released": "2015-06-01T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed23bdacd.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:20",
+    "season": 2,
+    "episode": 11,
+    "title": "Daniel Can't Ride Trolley / Daniel Can't Get What He Wants",
+    "released": "2015-06-22T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed38720c1.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:22",
+    "season": 2,
+    "episode": 12,
+    "title": "Nighttime in the Neighborhood",
+    "released": "2015-09-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed4c64d80.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:23",
+    "season": 2,
+    "episode": 13,
+    "title": "A Storm in the Neighborhood / After the Neighborhood Storm",
+    "released": "2015-09-08T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed5cc5ccb.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:25",
+    "season": 2,
+    "episode": 14,
+    "title": "Margaret's First Chime Time / Tiger Family Fun",
+    "released": "2015-09-09T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed6d42c27.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:27",
+    "season": 2,
+    "episode": 15,
+    "title": "Looking for Snowball / Daniel's Neighbors Help",
+    "released": "2015-09-10T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbed7fb8e4f.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:29",
+    "season": 2,
+    "episode": 16,
+    "title": "Daniel Makes A Mistake / Baking Mistakes",
+    "released": "2016-02-15T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbedc0d12a4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:31",
+    "season": 2,
+    "episode": 17,
+    "title": "Daniel Thinks of Others / Daniel Thinks of What Margaret Needs",
+    "released": "2016-02-16T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbedf1f10e9.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:33",
+    "season": 2,
+    "episode": 18,
+    "title": "Daniel Takes Care of Snowball / Margaret's Bathtime",
+    "released": "2016-02-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbee0579501.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:35",
+    "season": 2,
+    "episode": 19,
+    "title": "Friends and Feelings / Daniel's Day of Many Feelings",
+    "released": "2016-02-18T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbee1e7f24a.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:2:37",
+    "season": 2,
+    "episode": 20,
+    "title": "Daniel and Margaret Visit the Farm / Fireflies and Fireworks",
+    "released": "2016-07-04T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbbee30c1e24.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:1",
+    "season": 3,
+    "episode": 1,
+    "title": "No Red Sweater for Daniel / Teacher Harriet's New Hairdo",
+    "released": "2016-09-05T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc04238f618.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:3",
+    "season": 3,
+    "episode": 2,
+    "title": "Sharing at the Library / Daniel Shares with Margaret",
+    "released": "2016-09-06T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc059aa1767.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:5",
+    "season": 3,
+    "episode": 3,
+    "title": "Daniel's Allergy / Allergies at School",
+    "released": "2016-09-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc05c9aa33c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:7",
+    "season": 3,
+    "episode": 4,
+    "title": "Daniel Makes a Noisemaker / Daniel Makes the Neighborhood",
+    "released": "2016-09-08T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc05d98f105.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:9",
+    "season": 3,
+    "episode": 5,
+    "title": "The Neighborhood Fall Festival / Field Day at School",
+    "released": "2016-09-09T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc05e6cebcc.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:11",
+    "season": 3,
+    "episode": 6,
+    "title": "Daniel and O's Road Trip / Daniel's Puppet Plan",
+    "released": "2017-01-16T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc05f97e5db.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:13",
+    "season": 3,
+    "episode": 7,
+    "title": "Daniel and Margaret Play School / Treasure Hunt at the Castle",
+    "released": "2017-01-17T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc060858cd5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:15",
+    "season": 3,
+    "episode": 8,
+    "title": "Daniel's Happy Song / Prince Wednesday's Happy Birthday",
+    "released": "2017-01-18T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0618d6cc7.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:17",
+    "season": 3,
+    "episode": 9,
+    "title": "The Lemonade Stand / Mad At The Beach",
+    "released": "2017-05-09T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc063400536.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:19",
+    "season": 3,
+    "episode": 10,
+    "title": "Daniel Feels Two Feelings / The Neighborhood Carnival",
+    "released": "2017-05-11T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0643bda55.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:21",
+    "season": 3,
+    "episode": 11,
+    "title": "Tiger Family Trip",
+    "released": "2017-05-26T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0652c2ee7.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:22",
+    "season": 3,
+    "episode": 12,
+    "title": "Visiting Grandpere / The Tiger Family Goes Back Home",
+    "released": "2017-05-26T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0662516bb.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:24",
+    "season": 3,
+    "episode": 13,
+    "title": "Daniel's Bicycle / Katerina's Magic Trick",
+    "released": "2017-07-10T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc09597e8bc.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:26",
+    "season": 3,
+    "episode": 14,
+    "title": "Daniel Goes To Sleep / Prince Wednesday Sleeps Over",
+    "released": "2017-07-11T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0967d960a.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:28",
+    "season": 3,
+    "episode": 15,
+    "title": "Daniel Takes His Time / Sometimes It's Good To Go Slow",
+    "released": "2017-07-12T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0978ccd6d.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:30",
+    "season": 3,
+    "episode": 16,
+    "title": "King Daniel for the Day",
+    "released": "2017-09-04T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc098a776b8.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:31",
+    "season": 3,
+    "episode": 17,
+    "title": "Firefighters at School / Daniel's Doll",
+    "released": "2017-09-05T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc099a6cda8.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:33",
+    "season": 3,
+    "episode": 18,
+    "title": "Daniel's Very Different Day / Class Trip to the Library",
+    "released": "2017-09-06T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0a4b7e013.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:35",
+    "season": 3,
+    "episode": 19,
+    "title": "Daniel Loves Tigey / Daniel Needs Tigey at School",
+    "released": "2017-09-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0a3bc2dd4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:37",
+    "season": 3,
+    "episode": 20,
+    "title": "Daniel's Fish Dies / Daniel's Strawberry Seeds",
+    "released": "2018-02-26T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0a2dc5c86.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:39",
+    "season": 3,
+    "episode": 21,
+    "title": "Daniel Wants To Be Alone / Daniel's Alone Space",
+    "released": "2018-05-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0a1ebf44a.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:41",
+    "season": 3,
+    "episode": 22,
+    "title": "Daniel Gets Mad At Dad / Daniel Gets Mad At His Friends",
+    "released": "2018-05-08T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0a0bf29c9.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:43",
+    "season": 3,
+    "episode": 23,
+    "title": "Daniel Doesn't Want To Go Potty / Daniel Sits On The Potty",
+    "released": "2018-05-09T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc09f5d1c80.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:45",
+    "season": 3,
+    "episode": 24,
+    "title": "Circle Time Squabble / It's Not Okay to Hurt Someone",
+    "released": "2018-07-09T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc09e7977d5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:3:47",
+    "season": 3,
+    "episode": 25,
+    "title": "Daniel Learns About Lizards / Daniel Wonders About Trolley",
+    "released": "2018-07-10T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc09d7b8341.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:1",
+    "season": 4,
+    "episode": 1,
+    "title": "Daniel Finds Something to Do / Daniel's Royal Good Time",
+    "released": "2018-07-11T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0bc6b9eeb.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:3",
+    "season": 4,
+    "episode": 2,
+    "title": "Daniel's Lunch / Daniel's Toy",
+    "released": "2018-07-12T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0bd866f29.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:5",
+    "season": 4,
+    "episode": 3,
+    "title": "Jodi's First Day at School / Daniel Plays at Jodi's House",
+    "released": "2018-09-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0bead15f3.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:7",
+    "season": 4,
+    "episode": 4,
+    "title": "A New Friend at School / A New Friend at the Playground",
+    "released": "2018-09-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0bfaf3b35.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:9",
+    "season": 4,
+    "episode": 5,
+    "title": "Daniel Visits the Dentist / Daniel's First Haircut",
+    "released": "2019-01-07T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0c4ebf780.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:11",
+    "season": 4,
+    "episode": 6,
+    "title": "Daniel's Obstacle Course / Daniel Plays in a Gentle Way",
+    "released": "2019-01-08T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0c5ed7496.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:13",
+    "season": 4,
+    "episode": 7,
+    "title": "Daniel Learns to Ask First / Friends Ask First",
+    "released": "2019-01-09T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0efe73c80.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:15",
+    "season": 4,
+    "episode": 8,
+    "title": "Jodi's Mama Travels for Work / The Tiger Family Babysits",
+    "released": "2019-05-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f0dce082.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:17",
+    "season": 4,
+    "episode": 9,
+    "title": "Daniel Does Gymnastics / The Big Slide",
+    "released": "2019-05-21T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f1e7d24c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:19",
+    "season": 4,
+    "episode": 10,
+    "title": "Daniel's Blueberry Paws / Wow at the Library",
+    "released": "2019-05-22T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f2d78cd0.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:21",
+    "season": 4,
+    "episode": 11,
+    "title": "Margaret’s Birthday Buddy / Margaret’s Birthday Party",
+    "released": "2019-09-16T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f3cc8903.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:23",
+    "season": 4,
+    "episode": 12,
+    "title": "Find What Makes Your Family Special / Family Day",
+    "released": "2019-09-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f4cd4ad5.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:25",
+    "season": 4,
+    "episode": 13,
+    "title": "Daniel Likes to Be with Dad / Daniel Likes to Be with Mom",
+    "released": "2019-09-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f5bbb152.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:27",
+    "season": 4,
+    "episode": 14,
+    "title": "The Family Campout / A Game Night for Everyone",
+    "released": "2019-09-19T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f6aab0f7.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:29",
+    "season": 4,
+    "episode": 15,
+    "title": "Daniel’s Grr-ific Grandpere / Making Mozies with Nana",
+    "released": "2019-09-19T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f78e32b1.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:31",
+    "season": 4,
+    "episode": 16,
+    "title": "Daniel’s Tiger Twirl / You Can Play Your Own Way",
+    "released": "2020-01-06T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f8ccb676.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:33",
+    "season": 4,
+    "episode": 17,
+    "title": "Calm at the Restaurant / Calm in Class",
+    "released": "2020-01-07T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0f9a8222b.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:4:35",
+    "season": 4,
+    "episode": 18,
+    "title": "Mad at the Crayon Factory / Mad at School",
+    "released": "2020-01-08T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc0fa999838.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:1",
+    "season": 5,
+    "episode": 1,
+    "title": "Daniel's Substitute Teacher",
+    "released": "2020-08-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5f402e88e8a7f.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:2",
+    "season": 5,
+    "episode": 2,
+    "title": "Prince Wednesday's Accident / Daniel and Miss Elaina's Kite Accident",
+    "released": "2020-08-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc10378834c.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:4",
+    "season": 5,
+    "episode": 3,
+    "title": "Quiet Time at School / Naptime in Blanket City",
+    "released": "2020-08-19T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1048cc6fd.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:6",
+    "season": 5,
+    "episode": 4,
+    "title": "The Fire Drill / Daniel and Mom Go to the Market",
+    "released": "2020-08-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1059847a1.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:8",
+    "season": 5,
+    "episode": 5,
+    "title": "Daniel Waits with Dad / Margaret's New Shoes",
+    "released": "2020-08-21T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5fbc1066eaa9e.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:10",
+    "season": 5,
+    "episode": 6,
+    "title": "Daniel's New Friend Max / A New Friend at the Clock Factory",
+    "released": "2021-04-05T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:12",
+    "season": 5,
+    "episode": 7,
+    "title": "Jodi's Asthma / Daniel and Max Play at the Playground",
+    "released": "2021-04-06T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:14",
+    "season": 5,
+    "episode": 8,
+    "title": "Daniel's Rocking Chair / Prince Wednesday Gives Away His Book",
+    "released": "2021-04-07T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:16",
+    "season": 5,
+    "episode": 9,
+    "title": "Daniel Does It Himself / Daniel Learns to Swing",
+    "released": "2021-04-08T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:18",
+    "season": 5,
+    "episode": 10,
+    "title": "Margaret's First Thank You Day",
+    "released": "2021-08-16T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:19",
+    "season": 5,
+    "episode": 11,
+    "title": "Daniel Goes to the Hospital",
+    "released": "2021-08-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:20",
+    "season": 5,
+    "episode": 12,
+    "title": "Prince Tuesday Goes to College / Daniel Misses Grandpere",
+    "released": "2021-08-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:22",
+    "season": 5,
+    "episode": 13,
+    "title": "Tiger Family Lunch / Dinnertime at Jodi's",
+    "released": "2021-08-19T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:24",
+    "season": 5,
+    "episode": 14,
+    "title": "Daniel and Miss Elaina Bake Pretzels / O Gives Daniel Space",
+    "released": "2021-08-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:26",
+    "season": 5,
+    "episode": 15,
+    "title": "The Neighborhood Snowstorm",
+    "released": "2022-01-10T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:27",
+    "season": 5,
+    "episode": 16,
+    "title": "Daniel Listens to Dad / Daniel and Katerina Listen to Each Other",
+    "released": "2022-01-11T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:29",
+    "season": 5,
+    "episode": 17,
+    "title": "Margaret Gets All the Attention / Prince Tuesday Visits",
+    "released": "2022-01-12T19:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:31",
+    "season": 5,
+    "episode": 18,
+    "title": "Jodi's Lemonade Stand / Daniel Remembers What He Needs",
+    "released": "2022-05-16T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:33",
+    "season": 5,
+    "episode": 19,
+    "title": "Daniel Follows the Rules at the Pool / Daniel's First Swim Class",
+    "released": "2022-05-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:5:35",
+    "season": 5,
+    "episode": 20,
+    "title": "Disappointed at the Pool / Disappointed at the Farm",
+    "released": "2022-05-18T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:0:4",
+    "season": 5,
+    "episode": 21,
+    "title": "Daniel Visits a New Neighborhood",
+    "released": "2022-06-20T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/fanart/original/261511-4.jpg",
+    "runtime": "60min"
+   },
+   {
+    "id": "tt2014553:6:1",
+    "season": 6,
+    "episode": 1,
+    "title": "Daniel’s New Babysitter",
+    "released": "2022-09-05T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/1/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:2",
+    "season": 6,
+    "episode": 2,
+    "title": "Daniel Sleeps at the Treehouse",
+    "released": "2022-09-05T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/2/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:3",
+    "season": 6,
+    "episode": 3,
+    "title": "Daniel Feels Worried About Mom",
+    "released": "2022-09-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/3/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:4",
+    "season": 6,
+    "episode": 4,
+    "title": "Jodi Loses Benji",
+    "released": "2022-09-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/4/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:5",
+    "season": 6,
+    "episode": 5,
+    "title": "Jodi Tries Ballet",
+    "released": "2022-09-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/5/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:6",
+    "season": 6,
+    "episode": 6,
+    "title": "Daniel Tries Something New with Grandpere",
+    "released": "2022-09-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/6/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:7",
+    "season": 6,
+    "episode": 7,
+    "title": "Daniel Goes to Day Camp",
+    "released": "2022-09-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/7/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:8",
+    "season": 6,
+    "episode": 8,
+    "title": "Daniel’s Rainy Day at Camp",
+    "released": "2022-09-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/8/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:9",
+    "season": 6,
+    "episode": 9,
+    "title": "Daniel Gives a Gift",
+    "released": "2023-01-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/9/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:10",
+    "season": 6,
+    "episode": 10,
+    "title": "Daniel Receives a Gift",
+    "released": "2023-01-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/10/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:11",
+    "season": 6,
+    "episode": 11,
+    "title": "Miss Elaina's Bandage",
+    "released": "2023-01-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/11/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:12",
+    "season": 6,
+    "episode": 12,
+    "title": "A Fair Place to Play",
+    "released": "2023-01-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/12/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:13",
+    "season": 6,
+    "episode": 13,
+    "title": "Mr. Malik Comes Back to School",
+    "released": "2023-01-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/13/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:14",
+    "season": 6,
+    "episode": 14,
+    "title": "Daniel's Wintertime Walk",
+    "released": "2023-01-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/14/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:15",
+    "season": 6,
+    "episode": 15,
+    "title": "The Neighborhood Wedding",
+    "released": "2023-05-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/15/w780.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:6:16",
+    "season": 6,
+    "episode": 16,
+    "title": "Daniel and Miss Elaina's Obstacle Course",
+    "released": "2023-05-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/16/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:17",
+    "season": 6,
+    "episode": 17,
+    "title": "Daniel and O's Magic Show",
+    "released": "2023-05-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/17/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:18",
+    "season": 6,
+    "episode": 18,
+    "title": "Grandpere Sleeps Over",
+    "released": "2023-05-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/18/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:19",
+    "season": 6,
+    "episode": 19,
+    "title": "Tea Party at the Castle",
+    "released": "2023-05-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/19/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:20",
+    "season": 6,
+    "episode": 20,
+    "title": "Daniel Helps Take Care of Margaret",
+    "released": "2023-08-14T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/20/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:21",
+    "season": 6,
+    "episode": 21,
+    "title": "Daniel Goes to the Dinosaur Playground",
+    "released": "2023-08-14T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/21/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:22",
+    "season": 6,
+    "episode": 22,
+    "title": "Daniel's Important Job at the Market",
+    "released": "2023-08-15T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/22/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:23",
+    "season": 6,
+    "episode": 23,
+    "title": "Daniel's Important Job at the Enchanted Garden",
+    "released": "2023-08-15T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/23/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:24",
+    "season": 6,
+    "episode": 24,
+    "title": "Everyone Has a Turn at Show and Tell",
+    "released": "2023-08-16T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/24/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:25",
+    "season": 6,
+    "episode": 25,
+    "title": "Daniel Takes Turns at the Pool",
+    "released": "2023-08-16T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/25/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:26",
+    "season": 6,
+    "episode": 26,
+    "title": "Daniel and Max Ask to Play",
+    "released": "2023-08-17T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/26/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:27",
+    "season": 6,
+    "episode": 27,
+    "title": "Daniel Asks to Play at the Music Shop",
+    "released": "2023-08-17T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/27/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:28",
+    "season": 6,
+    "episode": 28,
+    "title": "Juan Carlos Visits the Neighborhood",
+    "released": "2024-01-01T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/28/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:29",
+    "season": 6,
+    "episode": 29,
+    "title": "Daniel Shows Juan Carlos The Clock Factory",
+    "released": "2024-01-01T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/29/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:30",
+    "season": 6,
+    "episode": 30,
+    "title": "Daniel and Miss Elaina Put Their Things Away",
+    "released": "2024-05-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/30/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:31",
+    "season": 6,
+    "episode": 31,
+    "title": "Daniel and Prince Wednesday Put Their Things Away",
+    "released": "2024-05-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/31/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:32",
+    "season": 6,
+    "episode": 32,
+    "title": "Pizza Day at School",
+    "released": "2024-05-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/32/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:33",
+    "season": 6,
+    "episode": 33,
+    "title": "Daniel and Jodi Like Different Things",
+    "released": "2024-05-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/33/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:34",
+    "season": 6,
+    "episode": 34,
+    "title": "Daniel's Surprising Day",
+    "released": "2024-05-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/34/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:6:35",
+    "season": 6,
+    "episode": 35,
+    "title": "Daniel Makes a Surprise",
+    "released": "2024-05-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/6/35/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:1",
+    "season": 7,
+    "episode": 1,
+    "title": "Something New About Trolley",
+    "released": "2024-08-12T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/1/w780.jpg",
+    "runtime": "30min"
+   },
+   {
+    "id": "tt2014553:7:2",
+    "season": 7,
+    "episode": 2,
+    "title": "Daniel Asks What Friends Like",
+    "released": "2024-08-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/2/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:3",
+    "season": 7,
+    "episode": 3,
+    "title": "Miss Elaina's Space Restaurant",
+    "released": "2024-08-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/3/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:4",
+    "season": 7,
+    "episode": 4,
+    "title": "Daniel Doesn't Want to Miss Out",
+    "released": "2024-08-14T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/4/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:5",
+    "season": 7,
+    "episode": 5,
+    "title": "Cousins at the Castle",
+    "released": "2024-08-14T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/5/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:6",
+    "season": 7,
+    "episode": 6,
+    "title": "Daniel and O Make Deliveries",
+    "released": "2024-08-15T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/6/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:7",
+    "season": 7,
+    "episode": 7,
+    "title": "Jodi Makes a Boat with Max",
+    "released": "2024-08-15T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/7/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:8",
+    "season": 7,
+    "episode": 8,
+    "title": "Daniel and Mom Make a Treat",
+    "released": "2025-01-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/8/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:9",
+    "season": 7,
+    "episode": 9,
+    "title": "Jodi Sleeps at Her Dad's House",
+    "released": "2025-01-06T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/9/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:10",
+    "season": 7,
+    "episode": 10,
+    "title": "Daniel Does It His Way",
+    "released": "2025-01-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/10/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:11",
+    "season": 7,
+    "episode": 11,
+    "title": "Katerina and O Go Ice Skating",
+    "released": "2025-01-07T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/11/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:12",
+    "season": 7,
+    "episode": 12,
+    "title": "Daniel and Dad Say Sorry",
+    "released": "2025-01-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/12/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:13",
+    "season": 7,
+    "episode": 13,
+    "title": "O The Owl Says Sorry",
+    "released": "2025-01-08T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/13/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:14",
+    "season": 7,
+    "episode": 14,
+    "title": "Daniel Finds Out What's Fair",
+    "released": "2025-01-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/14/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:15",
+    "season": 7,
+    "episode": 15,
+    "title": "O Finds Out What's Fair",
+    "released": "2025-01-09T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/15/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:16",
+    "season": 7,
+    "episode": 16,
+    "title": "Daniel and Max Visit the Farm",
+    "released": "2025-05-12T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/16/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:17",
+    "season": 7,
+    "episode": 17,
+    "title": "Prince Wednesday's Pet",
+    "released": "2025-05-12T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/17/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:18",
+    "season": 7,
+    "episode": 18,
+    "title": "Daniel Pretends at the Pool",
+    "released": "2025-05-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/18/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:19",
+    "season": 7,
+    "episode": 19,
+    "title": "Chrissie Pretends at the Library",
+    "released": "2025-05-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/19/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:20",
+    "season": 7,
+    "episode": 20,
+    "title": "Daniel Uses a New Bathroom",
+    "released": "2025-08-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/20/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:21",
+    "season": 7,
+    "episode": 21,
+    "title": "The Neighborhood Concert",
+    "released": "2025-08-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/21/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:22",
+    "season": 7,
+    "episode": 22,
+    "title": "Daniel and Grandpere Go Slow",
+    "released": "2025-08-12T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/22/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:23",
+    "season": 7,
+    "episode": 23,
+    "title": "Katerina and Jodi Make Mozies",
+    "released": "2025-08-12T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/23/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:24",
+    "season": 7,
+    "episode": 24,
+    "title": "Daniel Helps at the Crayon Factory",
+    "released": "2025-08-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/24/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:25",
+    "season": 7,
+    "episode": 25,
+    "title": "Miss Elaina Swims",
+    "released": "2025-08-13T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/25/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:26",
+    "season": 7,
+    "episode": 26,
+    "title": "Daniel Helps Teddy",
+    "released": "2026-01-26T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/26/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:27",
+    "season": 7,
+    "episode": 27,
+    "title": "Miss Elaina is Brave at the Dentist",
+    "released": "2026-01-26T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/27/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:28",
+    "season": 7,
+    "episode": 28,
+    "title": "Daniel Plays T-Ball",
+    "released": "2026-01-27T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/28/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:7:29",
+    "season": 7,
+    "episode": 29,
+    "title": "Max Plays at the Library",
+    "released": "2026-01-27T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/7/29/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:1",
+    "season": 8,
+    "episode": 1,
+    "title": "Grownups Come Back to the Music Shop",
+    "released": "2026-06-29T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/1/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:2",
+    "season": 8,
+    "episode": 2,
+    "title": "Katerina's Mommy Comes Back Home",
+    "released": "2026-06-29T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/2/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:3",
+    "season": 8,
+    "episode": 3,
+    "title": "Daniel Asks Before Touching Someone Else",
+    "released": "2026-08-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/3/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:4",
+    "season": 8,
+    "episode": 4,
+    "title": "Jodi Asks Before Touching Someone Else",
+    "released": "2026-08-10T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/4/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:5",
+    "season": 8,
+    "episode": 5,
+    "title": "Daniel's Morning Routine With Grandpere",
+    "released": "2026-08-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/5/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:8:6",
+    "season": 8,
+    "episode": 6,
+    "title": "Miss Elaina Gets Ready for Bed",
+    "released": "2026-08-11T22:30:00.000Z",
+    "thumbnail": "https://episodes.metahub.space/tt2014553/8/6/w780.jpg",
+    "runtime": "12min"
+   },
+   {
+    "id": "tt2014553:0:2",
+    "season": 0,
+    "episode": 1,
+    "title": "The Daniel Tiger Movie: Won't You Be Our Neighbor",
+    "released": "2018-09-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/episodes/261511/6849216.jpg",
+    "runtime": "45min"
+   },
+   {
+    "id": "tt2014553:0:3",
+    "season": 0,
+    "episode": 2,
+    "title": "Won't You Sing Along With Me?",
+    "released": "2020-08-17T18:30:00.000Z",
+    "thumbnail": "https://artworks.thetvdb.com/banners/series/261511/episodes/5f403c03e66d9.jpg",
+    "runtime": "30min"
+   }
+  ]
+ }
+}
